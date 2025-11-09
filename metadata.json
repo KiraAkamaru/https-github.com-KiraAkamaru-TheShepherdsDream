@@ -1,0 +1,5 @@
+{
+  "name": "Shepherd's Dream",
+  "description": "An interactive hand-drum sound prototype that lets you play multiple pre-tuned tones with your mouse or touch. Features recording, playback, and a calming, dreamlike aesthetic.",
+  "requestFramePermissions": []
+}
